@@ -28,7 +28,7 @@ The devirtualizer on this repository was developed independently by myself (Jere
 # Documentation / Feedback
 
 # License
-This project and all of its' source files are licensed under the MIT license. NASM is licensed under a seperate license, mentioned under NASM-LICENSE in the distribution.
+This project and all of its' source files are licensed under the MIT license. NASM is licensed under a separate license, mentioned under NASM-LICENSE in the distribution.
 
 # How to Use
 You must have the following installed to use the x86virt unpacker/devirtualizer:
